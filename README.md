@@ -17,7 +17,7 @@ Node.js<br/>
 Jest<br/>
 
 ## 📦 Installation
-git clone https://github.com/your-username/quadient.git<br/>
+git clone https://github.com/AggelosQubit/quadient.git<br/>
 cd quadient<br/>
 npm install<br/>
 ▶️ Run the script <br/>
