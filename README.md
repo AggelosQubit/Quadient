@@ -5,17 +5,18 @@ A small TypeScript project that implements a term suggestion system with scoring
 
 Built with clean architecture principles and fully tested using Jest.
 
-🚀 Features
+## 🚀 Features
 🔍 Term similarity scoring
 📊 Sorted suggestions based on relevance
 🧪 Full test coverage (100%)
 ✅ Input validation (alphanumeric checks, constraints)
-🛠️ Tech Stack
+
+## 🛠️ Tech Stack
 TypeScript
 Node.js
 Jest
 
-📦 Installation
+## 📦 Installation
 git clone https://github.com/your-username/quadient.git
 cd quadient
 npm install
@@ -24,7 +25,7 @@ npm run dev
 ▶️ Run the tests with 📈 Coverage
 npm run test
 
-📁 Project Structure
+## 📁 Project Structure
 src/
 |── index.ts
 ├── Classes/
@@ -36,15 +37,15 @@ src/
 ├── Interfaces/
 │   └── ITerme.ts
 
-🧠 Key Concepts
+## 🧠 Key Concepts
 Custom comparison logic for sorting terms
 String similarity handling
 Defensive programming with input validation
 Unit testing with edge case coverage
 ✍️ Author
 
-@AggelosQubit
+## @AggelosQubit
 
-📌 Notes
+## 📌 Notes
 
 This project was built as part of a technical exercise and focuses on code quality, correctness, and test coverage.
