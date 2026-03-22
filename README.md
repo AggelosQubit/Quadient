@@ -26,7 +26,7 @@ npm run dev
 npm run test
 
 ## 📁 Project Structure
-src/
+src/<br/>
 |── index.ts
 ├── Classes/
 │   └── Terme.ts
